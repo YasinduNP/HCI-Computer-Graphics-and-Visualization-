@@ -30,8 +30,8 @@ This app allows in-store designers to visualize room and furniture layouts in **
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/YasinduNP/HCI-Computer-Graphics-and-Visualization-.git
+cd HCI-Computer-Graphics-and-Visualization-
 ```
 
 ### 1. Install dependencies
