@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Furniture Design App 🪑✨
 
-## Getting Started
+A desktop-ready application built with **Vite + React + TypeScript + Tailwind CSS (v4)**.  
+This app allows in-store designers to visualize room and furniture layouts in **2D and 3D** (using `react-three-fiber` and `three.js`), customize sizes, colors, and save designs for customers.
 
-First, run the development server:
+---
 
+## 🚀 Features
+- Designer authentication (mock login for now)
+- Input room size, shape, and color scheme
+- Create new room designs
+- **2D view** (top-down layout with draggable furniture)
+- **3D view** (interactive visualization with react-three-fiber)
+- Scale, recolor, and shade designs
+- Save, edit, and delete designs (stored locally)
+- Preloaded furniture items (chairs, dining tables, side tables)
+
+---
+
+## 🛠️ Tech Stack
+- [React](https://react.dev/) – Library
+- [Next.js](https://nextjs.org/) – Framework
+- [TypeScript](https://www.typescriptlang.org/) – Type safety
+- [Tailwind CSS v4](https://tailwindcss.com/) – Styling
+- [react-three-fiber](https://docs.pmnd.rs/react-three-fiber/getting-started/introduction) & [three.js](https://threejs.org/) – 3D rendering
+-
+---
+
+## 📦 Getting Started
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 1. Install dependencies
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 1. Run the development server
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**This will start the app at http://localhost:3000/ (default Next.js port).**
