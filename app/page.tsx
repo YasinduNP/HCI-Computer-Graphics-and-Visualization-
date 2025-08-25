@@ -25,28 +25,25 @@ export default function Home() {
         </header>
 
         <div className="text-center">
-          {/* <Image
+          <Image
             src="/sofa.png"
             alt="Logo"
             width={550}
             height={550}
             className="mx-auto mb-4"
-          /> */}
-          <Canvas
+          />
+          {/* <Canvas
         camera={{ position: [5, 5, -15], fov: 50 }}
         shadows
         className="w-full h-[400px] md:h-[600px] lg:h-[800px]"
       >
-        {/* Lights */}
-        <ambientLight intensity={0.5} />
+                <ambientLight intensity={0.5} />
         <directionalLight position={[5, 10, 5]} intensity={1} castShadow />
 
-        {/* 3D Model */}
         <RoomModel scale={5} position={[0, 0, 0]} />
 
-        {/* Controls to rotate/zoom */}
         <OrbitControls />
-      </Canvas>
+      </Canvas> */}
           <h1 className="text-3xl font-bold mb-2">Welcome to Design Studio</h1>
           <p className="text-gray-600">Your creative space for designing interiors.</p>
         </div>
